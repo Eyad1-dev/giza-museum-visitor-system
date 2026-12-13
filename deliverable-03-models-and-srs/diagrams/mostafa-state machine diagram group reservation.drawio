@@ -1,0 +1,57 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="XvOQWmX48KoM1NZTUenb">
+    <mxGraphModel dx="378" dy="945" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="WaQ0TuMuFcXXpicG_YMM-2" parent="1" style="shape=waypoint;sketch=0;size=6;pointerEvents=1;points=[];fillColor=none;resizable=0;rotatable=0;perimeter=centerPerimeter;snapToPoint=1;strokeWidth=11;" value="" vertex="1">
+          <mxGeometry height="20" width="20" x="380" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="WaQ0TuMuFcXXpicG_YMM-3" edge="1" parent="1" source="WaQ0TuMuFcXXpicG_YMM-2" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.31;exitY=1.08;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" width="100" as="geometry">
+            <Array as="points" />
+            <mxPoint x="340" y="210" as="sourcePoint" />
+            <mxPoint x="390" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WaQ0TuMuFcXXpicG_YMM-10" edge="1" parent="1" source="WaQ0TuMuFcXXpicG_YMM-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WaQ0TuMuFcXXpicG_YMM-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WaQ0TuMuFcXXpicG_YMM-11" edge="1" parent="1" source="WaQ0TuMuFcXXpicG_YMM-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="WaQ0TuMuFcXXpicG_YMM-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="WaQ0TuMuFcXXpicG_YMM-4" parent="1" style="whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 22px;&quot;&gt;provisional&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="220" x="290" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="WaQ0TuMuFcXXpicG_YMM-7" parent="1" style="whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;confirmed&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="170" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="WaQ0TuMuFcXXpicG_YMM-8" parent="1" style="whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;expired&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="510" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="WaQ0TuMuFcXXpicG_YMM-12" edge="1" parent="1" source="WaQ0TuMuFcXXpicG_YMM-4" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;html=1;curved=0;rounded=0;endSize=8;startSize=8;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;innerLoopWaypoints=1;" target="WaQ0TuMuFcXXpicG_YMM-4" value="">
+          <mxGeometry relative="1" width="100" x="-0.4122" as="geometry">
+            <Array as="points">
+              <mxPoint x="560" y="355" />
+              <mxPoint x="560" y="400" />
+            </Array>
+            <mxPoint x="520" y="350" as="sourcePoint" />
+            <mxPoint x="530" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WaQ0TuMuFcXXpicG_YMM-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;requestGroupBlock(slot,size)&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;[eligible and enough places]&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;/hold places, gives referenc, set deadline&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="300" x="410" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="WaQ0TuMuFcXXpicG_YMM-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;updateGroupreservstion(newSize)&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;[befor deadline and places available]&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;/update size&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="280" x="560" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="WaQ0TuMuFcXXpicG_YMM-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;deadline reached [not confirmed]/releas places, notify operator&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="230" x="500" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="WaQ0TuMuFcXXpicG_YMM-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 19px;&quot;&gt;confirmGroupReservation(finalSize)&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 19px;&quot;&gt;[before deadline and enough places]&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 19px;&quot;&gt;/save final size ,release unused places, send confirmation&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="330" y="410" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

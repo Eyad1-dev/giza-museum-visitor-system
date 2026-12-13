@@ -1,0 +1,331 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="wAAYxBllar_8W3iy4NHf">
+    <mxGraphModel dx="2946" dy="1560" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="VXf4b91-T2-XTMtA05eS-1" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="320" width="320" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-2" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="320" width="320" x="530" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-3" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="320" width="320" x="40" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-5" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="320" width="320" x="1160" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-6" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="320" width="320" x="1160" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-7" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="320" width="320" x="1700" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-8" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="320" width="320" x="1700" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1. Find Reservation&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="120" x="50" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-10" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;fillColor=#bac8d3;strokeColor=#23445d;" value="GIZA MUSEUM / Tour operator" vertex="1">
+          <mxGeometry height="170" width="300" x="50" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-11" parent="VXf4b91-T2-XTMtA05eS-10" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="260" x="10" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-12" parent="VXf4b91-T2-XTMtA05eS-10" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;i&gt;Reservation ID&lt;/i&gt;" vertex="1">
+          <mxGeometry height="30" width="90" x="10" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-14" parent="VXf4b91-T2-XTMtA05eS-10" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="GR-1042" vertex="1">
+          <mxGeometry height="30" width="90" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-17" parent="VXf4b91-T2-XTMtA05eS-10" style="text;html=1;whiteSpace=wrap;strokeColor=#006EAF;fillColor=#1ba1e2;align=left;verticalAlign=middle;rounded=0;fontColor=light-dark(#FFFFFF,#FFFFFF);" value="&lt;h4&gt;Find Reservation&lt;/h4&gt;" vertex="1">
+          <mxGeometry height="30" width="110" x="10" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;labelBorderColor=none;textShadow=1;labelBackgroundColor=none;" value="&lt;b&gt;Confirm group reservation&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="190" x="40" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="USER Enter the ID and select Find Reservation" vertex="1">
+          <mxGeometry height="30" width="280" x="40" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-19" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#8A8A8A);" value="SYSTEM look up the reservation. Found: got to 2. Not Found: Show A" vertex="1">
+          <mxGeometry height="30" width="310" x="45" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-20" edge="1" parent="1" source="VXf4b91-T2-XTMtA05eS-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="VXf4b91-T2-XTMtA05eS-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="180" y="410" as="sourcePoint" />
+            <mxPoint x="230" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#FF9999);" value="Not Found" vertex="1">
+          <mxGeometry height="30" width="60" x="200" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#FF9999);" value="A Reservation Not Found" vertex="1">
+          <mxGeometry height="30" width="170" x="30" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-31" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;fillColor=#bac8d3;strokeColor=#23445d;" value="GIZA MUSEUM / Tour operator" vertex="1">
+          <mxGeometry height="170" width="300" x="50" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-32" parent="VXf4b91-T2-XTMtA05eS-31" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="260" x="10" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-33" parent="VXf4b91-T2-XTMtA05eS-31" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;i&gt;Reservation ID&lt;/i&gt;" vertex="1">
+          <mxGeometry height="30" width="90" x="10" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-34" parent="VXf4b91-T2-XTMtA05eS-31" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="GR-1042" vertex="1">
+          <mxGeometry height="30" width="90" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-35" parent="VXf4b91-T2-XTMtA05eS-31" style="text;html=1;whiteSpace=wrap;strokeColor=#006EAF;fillColor=#1ba1e2;align=left;verticalAlign=middle;rounded=0;fontColor=light-dark(#FFFFFF,#FFFFFF);" value="&lt;h4&gt;Find Reservation&lt;/h4&gt;" vertex="1">
+          <mxGeometry height="30" width="110" x="10" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;labelBorderColor=none;textShadow=1;labelBackgroundColor=none;fontColor=light-dark(#000000,#FF9999);" value="&lt;b&gt;Reservation not found&amp;nbsp; &amp;nbsp;&amp;nbsp;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="190" x="40" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="USER Correct the ID and search again" vertex="1">
+          <mxGeometry height="30" width="280" x="40" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-38" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#8A8A8A);" value="SYSTEM keep the search screen open and show the error. Retry at 1" vertex="1">
+          <mxGeometry height="30" width="310" x="45" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-41" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Check the reservation ID and try again" vertex="1">
+          <mxGeometry height="30" width="225" x="50" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-42" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;fillColor=#bac8d3;strokeColor=#23445d;" value="GIZA MUSEUM / Tour operator" vertex="1">
+          <mxGeometry height="170" width="300" x="540" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-44" parent="VXf4b91-T2-XTMtA05eS-42" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;i&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;Slot: SLOT-18&lt;/font&gt;&lt;/i&gt;&lt;div&gt;&lt;i&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;Reserved / held places:50&lt;/font&gt;&lt;/i&gt;&lt;/div&gt;&lt;div&gt;&lt;i&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;Status: Provisional&lt;/font&gt;&lt;/i&gt;&lt;/div&gt;&lt;div&gt;&lt;i&gt;&lt;font style=&quot;font-size: 7px;&quot;&gt;Confirm before: 18 Dec 2026, 10:00&lt;/font&gt;&lt;/i&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="90" x="10" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-46" parent="VXf4b91-T2-XTMtA05eS-42" style="text;html=1;whiteSpace=wrap;strokeColor=#006EAF;fillColor=#1ba1e2;align=left;verticalAlign=middle;rounded=0;fontColor=light-dark(#FFFFFF,#FFFFFF);" value="&lt;h4&gt;Continue&lt;/h4&gt;" vertex="1">
+          <mxGeometry height="30" width="110" x="10" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-47" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;labelBorderColor=none;textShadow=1;labelBackgroundColor=none;" value="&lt;b&gt;Reservation GR-1042&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="190" x="530" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-48" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="USER Review the reservation and select Continue" vertex="1">
+          <mxGeometry height="30" width="280" x="530" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-49" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#8A8A8A);" value="SYSTEM Display the slot, status and the confirmation deadline" vertex="1">
+          <mxGeometry height="30" width="310" x="535" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-50" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="VXf4b91-T2-XTMtA05eS-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="360" y="200" as="sourcePoint" />
+            <mxPoint x="410" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-51" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="VXf4b91-T2-XTMtA05eS-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="850" y="200" as="sourcePoint" />
+            <mxPoint x="900" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-52" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2 Review Details" vertex="1">
+          <mxGeometry height="30" width="120" x="530" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-53" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;fillColor=#bac8d3;strokeColor=#23445d;" value="GIZA MUSEUM / Tour operator" vertex="1">
+          <mxGeometry height="170" width="300" x="1170" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-54" parent="VXf4b91-T2-XTMtA05eS-53" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="260" x="10" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-55" parent="VXf4b91-T2-XTMtA05eS-53" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="Final group size" vertex="1">
+          <mxGeometry height="30" width="120" x="10" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-56" parent="VXf4b91-T2-XTMtA05eS-53" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="45" vertex="1">
+          <mxGeometry height="30" width="90" x="-20" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-57" parent="VXf4b91-T2-XTMtA05eS-53" style="text;html=1;whiteSpace=wrap;strokeColor=#006EAF;fillColor=#1ba1e2;align=left;verticalAlign=middle;rounded=0;fontColor=light-dark(#FFFFFF,#FFFFFF);" value="&lt;h4&gt;Confirm reservation&lt;/h4&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="10" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-65" parent="VXf4b91-T2-XTMtA05eS-53" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Extra places, if needed, depend on avaialablity" vertex="1">
+          <mxGeometry height="30" width="280" x="-2" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-64" parent="VXf4b91-T2-XTMtA05eS-53" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Use a positive whole number." vertex="1">
+          <mxGeometry height="30" width="165" x="10" y="93" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-59" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="USER Enter the final size and select confirm" vertex="1">
+          <mxGeometry height="30" width="280" x="1160" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-60" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#8A8A8A);" value="SYSTEM Recheck status, deadline, size and any extra places required" vertex="1">
+          <mxGeometry height="30" width="310" x="1165" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-61" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="3 Enter final group size" vertex="1">
+          <mxGeometry height="30" width="150" x="1160" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-63" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Held places: 50" vertex="1">
+          <mxGeometry height="30" width="130" x="1160" y="158" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-66" edge="1" parent="1" source="VXf4b91-T2-XTMtA05eS-5" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.502;entryY=-0.006;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="VXf4b91-T2-XTMtA05eS-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1320" y="370" as="sourcePoint" />
+            <mxPoint x="1320" y="590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-67" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="VXf4b91-T2-XTMtA05eS-4" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.1661" as="geometry">
+            <Array as="points">
+              <mxPoint x="690" y="480" />
+            </Array>
+            <mxPoint x="1320" y="480" as="sourcePoint" />
+            <mxPoint x="720" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-68" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="VXf4b91-T2-XTMtA05eS-8" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.574" as="geometry">
+            <Array as="points">
+              <mxPoint x="1860" y="480" />
+            </Array>
+            <mxPoint x="1320" y="480" as="sourcePoint" />
+            <mxPoint x="1370" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-69" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#FF9999);" value="Status / deadline" vertex="1">
+          <mxGeometry height="30" width="60" x="700" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-70" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#FF9999);" value="Confirmation rejected - show the relevant state below" vertex="1">
+          <mxGeometry height="30" width="330" x="670" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-71" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#FF9999);" value="Invalid size" vertex="1">
+          <mxGeometry height="30" width="60" x="1330" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-72" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#FF6666);" value="Insufficient places" vertex="1">
+          <mxGeometry height="30" width="60" x="1870" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-86" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;fillColor=#bac8d3;strokeColor=#23445d;" value="GIZA MUSEUM / Tour operator" vertex="1">
+          <mxGeometry height="260" width="310" x="540" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-90" parent="VXf4b91-T2-XTMtA05eS-86" style="text;html=1;whiteSpace=wrap;strokeColor=#006EAF;fillColor=#1ba1e2;align=left;verticalAlign=middle;rounded=0;fontColor=light-dark(#FFFFFF,#FFFFFF);" value="&lt;h4&gt;Find Reservation&lt;/h4&gt;" vertex="1">
+          <mxGeometry height="30" width="110" x="10" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-4" parent="VXf4b91-T2-XTMtA05eS-86" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="320" width="320" x="-10" y="-60" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-113" parent="VXf4b91-T2-XTMtA05eS-86" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Show the applicable reason:" vertex="1">
+          <mxGeometry height="30" width="198" x="-18" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-112" parent="VXf4b91-T2-XTMtA05eS-86" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="-Reservation is not provisional; or" vertex="1">
+          <mxGeometry height="30" width="188" x="2" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-111" parent="VXf4b91-T2-XTMtA05eS-86" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="-Confirmation deadline has been reached" vertex="1">
+          <mxGeometry height="30" width="280" x="-22" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-114" parent="VXf4b91-T2-XTMtA05eS-86" style="text;html=1;whiteSpace=wrap;strokeColor=#006EAF;fillColor=#1ba1e2;align=left;verticalAlign=middle;rounded=0;fontColor=light-dark(#FFFFFF,#FFFFFF);" value="&lt;h4&gt;Back to reservations&lt;/h4&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="10" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-115" parent="VXf4b91-T2-XTMtA05eS-86" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;fillColor=#bac8d3;strokeColor=#23445d;" value="GIZA MUSEUM / Tour operator" vertex="1">
+          <mxGeometry height="170" width="300" y="-5" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-93" parent="VXf4b91-T2-XTMtA05eS-86" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#8A8A8A);" value="SYSTEM Reject confirmartion. Do not show a new successful confirmation. END." vertex="1">
+          <mxGeometry height="30" width="310" x="-5" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-92" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="USER Read the reason and return to reservations." vertex="1">
+          <mxGeometry height="30" width="280" x="530" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-94" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;fillColor=#bac8d3;strokeColor=#23445d;" value="GIZA MUSEUM / Tour operator" vertex="1">
+          <mxGeometry height="170" width="300" x="1170" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-95" parent="VXf4b91-T2-XTMtA05eS-94" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="260" x="10" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-96" parent="VXf4b91-T2-XTMtA05eS-94" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;i&gt;Final group size&lt;/i&gt;" vertex="1">
+          <mxGeometry height="30" width="90" x="10" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-97" parent="VXf4b91-T2-XTMtA05eS-94" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="0" vertex="1">
+          <mxGeometry height="30" width="90" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-98" parent="VXf4b91-T2-XTMtA05eS-94" style="text;html=1;whiteSpace=wrap;strokeColor=#006EAF;fillColor=#1ba1e2;align=left;verticalAlign=middle;rounded=0;fontColor=light-dark(#FFFFFF,#FFFFFF);" value="&lt;h4&gt;Confirm reservation&lt;/h4&gt;" vertex="1">
+          <mxGeometry height="30" width="125" x="10" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-99" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;labelBorderColor=none;textShadow=1;labelBackgroundColor=none;fontColor=light-dark(#000000,#FF9999);" value="Enter a whole positive number" vertex="1">
+          <mxGeometry height="30" width="190" x="1165" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-100" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="USER Correct the size and select Confirm again" vertex="1">
+          <mxGeometry height="30" width="280" x="1160" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-101" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#8A8A8A);" value="SYSTEM Show validation beside the input. Return to 3 and recheck all rules." vertex="1">
+          <mxGeometry height="30" width="310" x="1165" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-102" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;fillColor=#bac8d3;strokeColor=#23445d;" value="GIZA MUSEUM / Tour operator" vertex="1">
+          <mxGeometry height="170" width="300" x="1710" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-103" parent="VXf4b91-T2-XTMtA05eS-102" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="260" x="10" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-104" parent="VXf4b91-T2-XTMtA05eS-102" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;i&gt;Final group size&lt;/i&gt;" vertex="1">
+          <mxGeometry height="30" width="90" x="10" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-105" parent="VXf4b91-T2-XTMtA05eS-102" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="60" vertex="1">
+          <mxGeometry height="30" width="90" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-106" parent="VXf4b91-T2-XTMtA05eS-102" style="text;html=1;whiteSpace=wrap;strokeColor=#006EAF;fillColor=#1ba1e2;align=left;verticalAlign=middle;rounded=0;fontColor=light-dark(#FFFFFF,#FFFFFF);" value="&lt;h4&gt;Confirm reservation&lt;/h4&gt;" vertex="1">
+          <mxGeometry height="30" width="125" x="10" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-126" parent="VXf4b91-T2-XTMtA05eS-102" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#FF9999);" value="Maximum group size now: 55" vertex="1">
+          <mxGeometry height="30" width="200" x="-7" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-125" parent="VXf4b91-T2-XTMtA05eS-102" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#FF9999);" value="Cannot confirm 60 people." vertex="1">
+          <mxGeometry height="30" width="190" x="-10" y="83" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-108" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="USER Reduce the size and submit again, or leave." vertex="1">
+          <mxGeometry height="30" width="280" x="1700" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-109" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#8A8A8A);" value="SYSTEM Show the current maximum. Retry at 3 with fresh availability checks." vertex="1">
+          <mxGeometry height="30" width="310" x="1705" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-110" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontColor=light-dark(#000000,#FF9999);" value="Confirmation rejected" vertex="1">
+          <mxGeometry height="30" width="140" x="542" y="655" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-122" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontColor=light-dark(#000000,#FF9999);" value="B Cannot confirm" vertex="1">
+          <mxGeometry height="30" width="140" x="535" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-123" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#FF9999);" value="C Invalid group size" vertex="1">
+          <mxGeometry height="30" width="125" x="1165" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-124" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontColor=light-dark(#000000,#FF9999);" value="D Not enough spaces" vertex="1">
+          <mxGeometry height="30" width="190" x="1700" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-127" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#FF9999);" value="50 held + 5 extra places avaialble" vertex="1">
+          <mxGeometry height="30" width="215" x="1705" y="733" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-128" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="VXf4b91-T2-XTMtA05eS-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1480" y="200" as="sourcePoint" />
+            <mxPoint x="1530" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-137" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;fillColor=#bac8d3;strokeColor=#23445d;" value="GIZA MUSEUM / Tour operator" vertex="1">
+          <mxGeometry height="170" width="300" x="1710" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-139" parent="VXf4b91-T2-XTMtA05eS-137" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="Reservation Confirmed" vertex="1">
+          <mxGeometry height="30" width="165" x="-2.5" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-140" parent="VXf4b91-T2-XTMtA05eS-137" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Reservation: GR-1042" vertex="1">
+          <mxGeometry height="30" width="182.5" x="-20" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-141" parent="VXf4b91-T2-XTMtA05eS-137" style="text;html=1;whiteSpace=wrap;strokeColor=#006EAF;fillColor=#1ba1e2;align=left;verticalAlign=middle;rounded=0;fontColor=light-dark(#FFFFFF,#FFFFFF);" value="&lt;h4&gt;Back to reservations&lt;/h4&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="10" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-142" parent="VXf4b91-T2-XTMtA05eS-137" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Released places: 5&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="280" x="-2.5" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-143" parent="VXf4b91-T2-XTMtA05eS-137" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Confirmed group size: 45&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;nbsp;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="165" x="10" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-144" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Status: Confirmed" vertex="1">
+          <mxGeometry height="30" width="140" x="1700" y="177" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-145" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="USER Read the result; return to reservations" vertex="1">
+          <mxGeometry height="30" width="280" x="1700" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-146" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#8A8A8A);" value="SYSTEM Confirm the final size and release unused held places. END." vertex="1">
+          <mxGeometry height="30" width="310" x="1705" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="VXf4b91-T2-XTMtA05eS-148" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;4 Confirmation complete&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="190" x="1695" y="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

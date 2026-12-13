@@ -1,0 +1,619 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="RFkm1jspA_WpzoIiHe36">
+    <mxGraphModel dx="3764" dy="2357" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="i__5umph1ekS_tAJ_QMA-10" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="490" width="660" x="95" y="184" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-1" parent="i__5umph1ekS_tAJ_QMA-10" style="whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="350" width="650" x="10" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-2" parent="i__5umph1ekS_tAJ_QMA-10" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#647687;fontColor=#ffffff;strokeColor=light-dark(#000000,#000000);strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="45" width="650" x="10" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-3" parent="i__5umph1ekS_tAJ_QMA-10" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;h3&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Giza Museum&amp;nbsp;&lt;/font&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="30" width="130" x="20" y="57.5" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-4" parent="i__5umph1ekS_tAJ_QMA-10" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Home&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="430" y="57.5" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-5" parent="i__5umph1ekS_tAJ_QMA-10" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Tickets ▼&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="90" x="520" y="57.5" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-6" parent="i__5umph1ekS_tAJ_QMA-10" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="01" vertex="1">
+          <mxGeometry height="38" width="38" x="10" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-7" parent="i__5umph1ekS_tAJ_QMA-10" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 21px;&quot;&gt;&lt;b&gt;Main menu&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="50" y="4" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-8" parent="i__5umph1ekS_tAJ_QMA-10" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Shared navigation" vertex="1">
+          <mxGeometry height="30" width="140" x="510" y="8" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-9" parent="i__5umph1ekS_tAJ_QMA-10" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;p&gt;&lt;b&gt;&lt;font style=&quot;font-size: 19px;&quot;&gt;Open Tickets and select Purchase Tickets&lt;/font&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;.&lt;br&gt;&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;strong style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-size: 12px;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;span style=&quot;font-weight: normal; font-size: 14px;&quot;&gt;The ticket selection form opens&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;strong&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;font style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Go to 02&lt;/font&gt;&lt;/font&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="80" width="400" x="3" y="412" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-81" parent="i__5umph1ekS_tAJ_QMA-10" style="whiteSpace=wrap;html=1;strokeWidth=3;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);fontColor=light-dark(#000000,#000000);align=left;" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;&lt;b style=&quot;&quot;&gt;&amp;nbsp; &amp;nbsp; Purchase Tickets&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="45" width="165" x="470" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-82" edge="1" parent="i__5umph1ekS_tAJ_QMA-10" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=light-dark(#000000,#000000);entryX=0.788;entryY=0.778;entryDx=0;entryDy=0;entryPerimeter=0;startSize=8;endSize=9;sourcePerimeterSpacing=0;fixedPointSpacing=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="619.98" y="149.98000000000002" as="sourcePoint" />
+            <mxPoint x="590" y="119.99999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-83" parent="i__5umph1ekS_tAJ_QMA-10" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Plan your museum visit&lt;/h1&gt;&lt;p&gt;Choose a date and an entry time to book your tickets&lt;/p&gt;" vertex="1">
+          <mxGeometry height="120" width="305" x="25" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-84" edge="1" parent="i__5umph1ekS_tAJ_QMA-10" source="i__5umph1ekS_tAJ_QMA-1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=light-dark(#000000,#818181);exitX=0.962;exitY=0.674;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="323" y="246.00000000000034" as="sourcePoint" />
+            <mxPoint x="48" y="295.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-85" parent="i__5umph1ekS_tAJ_QMA-10" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;Have your QR tickets ready at the entrance.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="262" x="48" y="306" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-11" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="500" width="660" x="910" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-12" parent="i__5umph1ekS_tAJ_QMA-11" style="whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);strokeWidth=2;" value="&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="350" width="650" x="10" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-13" parent="i__5umph1ekS_tAJ_QMA-11" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#647687;fontColor=#ffffff;strokeColor=light-dark(#000000,#000000);strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="45" width="650" x="10" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-14" parent="i__5umph1ekS_tAJ_QMA-11" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;h3&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Giza Museum&amp;nbsp;&lt;/font&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="30" width="130" x="20" y="57.5" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-15" parent="i__5umph1ekS_tAJ_QMA-11" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Home&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="430" y="57.5" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-16" parent="i__5umph1ekS_tAJ_QMA-11" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Tickets ▼&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="90" x="520" y="57.5" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-17" parent="i__5umph1ekS_tAJ_QMA-11" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="02" vertex="1">
+          <mxGeometry height="38" width="38" x="10" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-18" parent="i__5umph1ekS_tAJ_QMA-11" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 21px;&quot;&gt;&lt;b&gt;Ticket Selection&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="180" x="50" y="4" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-19" parent="i__5umph1ekS_tAJ_QMA-11" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;UI-UC02-01&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="510" y="8" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-20" parent="i__5umph1ekS_tAJ_QMA-11" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;p&gt;&lt;b&gt;&lt;font style=&quot;font-size: 19px;&quot;&gt;Choose 2 adults and 1 students, then select contiue&lt;/font&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;.&lt;br&gt;&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;strong style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-size: 12px;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;span style=&quot;font-weight: normal; font-size: 14px;&quot;&gt;The system checks the selection and available places.&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;strong&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;font style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Valid Go to 03 / Rejected Go to 06&lt;/font&gt;&lt;/font&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="86" width="480" x="7" y="414" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-86" parent="i__5umph1ekS_tAJ_QMA-11" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Select tickets&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="121" x="23" y="99" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-87" parent="i__5umph1ekS_tAJ_QMA-11" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="Visit date" vertex="1">
+          <mxGeometry height="30" width="60" x="25" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-88" parent="i__5umph1ekS_tAJ_QMA-11" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#000000,#FFFFFF);strokeWidth=2;strokeColor=light-dark(#000000,#000000);perimeterSpacing=0;fontColor=light-dark(#000000,#000000);" value="20 December 2026&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;strong&gt;▼&lt;/strong&gt;&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="210" x="29" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-89" parent="i__5umph1ekS_tAJ_QMA-11" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#000000,#FFFFFF);strokeWidth=2;strokeColor=light-dark(#000000,#000000);perimeterSpacing=0;fontColor=light-dark(#000000,#000000);" value="10:00 AM&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;nbsp;&lt;strong&gt;▼&lt;/strong&gt;&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="130" x="270" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-90" parent="i__5umph1ekS_tAJ_QMA-11" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="Entry time" vertex="1">
+          <mxGeometry height="30" width="70" x="264" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-92" edge="1" parent="i__5umph1ekS_tAJ_QMA-11" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=light-dark(#000000,#818181);exitX=0.962;exitY=0.674;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="612" y="251.25" as="sourcePoint" />
+            <mxPoint x="25" y="250.75" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-94" parent="i__5umph1ekS_tAJ_QMA-11" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="Ticket type" vertex="1">
+          <mxGeometry height="30" width="70" x="24" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-95" parent="i__5umph1ekS_tAJ_QMA-11" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="Price per ticket" vertex="1">
+          <mxGeometry height="30" width="90" x="290" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-97" parent="i__5umph1ekS_tAJ_QMA-11" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="Adult" vertex="1">
+          <mxGeometry height="30" width="60" x="17" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-96" parent="i__5umph1ekS_tAJ_QMA-11" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="Student" vertex="1">
+          <mxGeometry height="30" width="60" x="21" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-98" parent="i__5umph1ekS_tAJ_QMA-11" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="EGP 100" vertex="1">
+          <mxGeometry height="30" width="60" x="290" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-99" parent="i__5umph1ekS_tAJ_QMA-11" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="EGP50" vertex="1">
+          <mxGeometry height="30" width="60" x="285" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-100" parent="i__5umph1ekS_tAJ_QMA-11" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="Quantity" vertex="1">
+          <mxGeometry height="30" width="60" x="500" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-101" parent="i__5umph1ekS_tAJ_QMA-11" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#000000,#FFFFFF);strokeWidth=2;strokeColor=light-dark(#000000,#000000);perimeterSpacing=0;fontColor=light-dark(#000000,#000000);" value="&amp;nbsp;&lt;b&gt;−&lt;/b&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &lt;b&gt;2&lt;/b&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;b&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;+&lt;/font&gt;&lt;/b&gt;&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="130" x="465" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-126" parent="i__5umph1ekS_tAJ_QMA-11" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#000000,#FFFFFF);strokeWidth=2;strokeColor=light-dark(#000000,#000000);perimeterSpacing=0;fontColor=light-dark(#000000,#000000);" value="&amp;nbsp;&lt;b&gt;−&lt;/b&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &lt;b&gt;1&amp;nbsp;&lt;/b&gt; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;b&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;+&lt;/font&gt;&lt;/b&gt;&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="130" x="465" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-153" parent="i__5umph1ekS_tAJ_QMA-11" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;3 tickets selected&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="10" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-154" parent="i__5umph1ekS_tAJ_QMA-11" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 14px;&quot; face=&quot;Verdana&quot;&gt;&lt;b style=&quot;&quot;&gt;Continue&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="45" width="145" x="440" y="348" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-155" edge="1" parent="i__5umph1ekS_tAJ_QMA-11" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=light-dark(#000000,#000000);entryX=0.788;entryY=0.778;entryDx=0;entryDy=0;entryPerimeter=0;startSize=14;endSize=9;sourcePerimeterSpacing=0;fixedPointSpacing=1;strokeWidth=3;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="628.98" y="410" as="sourcePoint" />
+            <mxPoint x="585" y="380.02" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-21" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="500" width="660" x="95" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-22" parent="i__5umph1ekS_tAJ_QMA-21" style="whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="350" width="650" x="10" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-23" parent="i__5umph1ekS_tAJ_QMA-21" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#647687;fontColor=#ffffff;strokeColor=light-dark(#000000,#000000);strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="45" width="650" x="10" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-24" parent="i__5umph1ekS_tAJ_QMA-21" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;h3&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Giza Museum&amp;nbsp;&lt;/font&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="30" width="130" x="20" y="57.5" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-25" parent="i__5umph1ekS_tAJ_QMA-21" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Home&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="430" y="57.5" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-26" parent="i__5umph1ekS_tAJ_QMA-21" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Tickets ▼&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="90" x="520" y="57.5" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-27" parent="i__5umph1ekS_tAJ_QMA-21" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="03" vertex="1">
+          <mxGeometry height="38" width="38" x="10" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-28" parent="i__5umph1ekS_tAJ_QMA-21" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 21px;&quot;&gt;&lt;b&gt;Purchase Summary&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="210" x="50" y="4" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-29" parent="i__5umph1ekS_tAJ_QMA-21" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;UI-UC02-02&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="510" y="8" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-30" parent="i__5umph1ekS_tAJ_QMA-21" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;p&gt;&lt;b&gt;&lt;font style=&quot;font-size: 19px;&quot;&gt;Review the total and select Proceed to Payment.&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;strong style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-size: 12px;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;span style=&quot;font-weight: normal; font-size: 14px;&quot;&gt;Edit Selection returns to the ticket form.&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&lt;strong&gt;Proceed Go to 04 / Edit Go to 02&lt;/strong&gt;&lt;/span&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="88" width="450" x="4" y="412" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-157" parent="i__5umph1ekS_tAJ_QMA-21" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;b style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 23px;&quot;&gt;Purchase summary&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="220" x="20" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-158" parent="i__5umph1ekS_tAJ_QMA-21" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="20 December 2026 / 10:00 AM" vertex="1">
+          <mxGeometry height="30" width="180" x="17" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-159" edge="1" parent="i__5umph1ekS_tAJ_QMA-21" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=light-dark(#000000,#818181);exitX=0.992;exitY=0.457;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="645.3" y="183.95" as="sourcePoint" />
+            <mxPoint x="20" y="183.95" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-160" parent="i__5umph1ekS_tAJ_QMA-21" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="Adult" vertex="1">
+          <mxGeometry height="30" width="60" x="14" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-162" parent="i__5umph1ekS_tAJ_QMA-21" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="Student" vertex="1">
+          <mxGeometry height="30" width="60" x="20" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-163" parent="i__5umph1ekS_tAJ_QMA-21" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="2&amp;nbsp; X&amp;nbsp; EGP 100" vertex="1">
+          <mxGeometry height="30" width="90" x="310" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-165" parent="i__5umph1ekS_tAJ_QMA-21" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="1&amp;nbsp; X&amp;nbsp; EGP 50" vertex="1">
+          <mxGeometry height="30" width="90" x="311" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-166" parent="i__5umph1ekS_tAJ_QMA-21" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="200" vertex="1">
+          <mxGeometry height="30" width="90" x="535" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-167" parent="i__5umph1ekS_tAJ_QMA-21" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="50" vertex="1">
+          <mxGeometry height="30" width="90" x="535" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-168" edge="1" parent="i__5umph1ekS_tAJ_QMA-21" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=light-dark(#000000,#818181);exitX=0.992;exitY=0.457;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="650" y="300" as="sourcePoint" />
+            <mxPoint x="24.69999999999999" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-170" parent="i__5umph1ekS_tAJ_QMA-21" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;Total&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="14" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-171" parent="i__5umph1ekS_tAJ_QMA-21" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;3 Tickets&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="96" x="304" y="307" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-217" parent="i__5umph1ekS_tAJ_QMA-21" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="EGP 250" vertex="1">
+          <mxGeometry height="30" width="90" x="535" y="307" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-218" parent="i__5umph1ekS_tAJ_QMA-21" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);strokeWidth=2;fontColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Edit Selection&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="20" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-219" parent="i__5umph1ekS_tAJ_QMA-21" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Proceed to Payment&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="200" x="410" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-220" edge="1" parent="i__5umph1ekS_tAJ_QMA-21" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=light-dark(#000000,#000000);entryX=0.788;entryY=0.778;entryDx=0;entryDy=0;entryPerimeter=0;startSize=14;endSize=9;sourcePerimeterSpacing=0;fixedPointSpacing=1;strokeWidth=3;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="650" y="399.98" as="sourcePoint" />
+            <mxPoint x="606.02" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-31" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="500" width="660" x="910" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-32" parent="i__5umph1ekS_tAJ_QMA-31" style="whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="350" width="650" x="10" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-33" parent="i__5umph1ekS_tAJ_QMA-31" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#647687;fontColor=#ffffff;strokeColor=light-dark(#000000,#000000);strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="45" width="650" x="10" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-34" parent="i__5umph1ekS_tAJ_QMA-31" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;h3&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Giza Museum&amp;nbsp;&lt;/font&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="30" width="130" x="20" y="57.5" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-35" parent="i__5umph1ekS_tAJ_QMA-31" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Home&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="430" y="57.5" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-36" parent="i__5umph1ekS_tAJ_QMA-31" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Tickets ▼&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="90" x="520" y="57.5" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-37" parent="i__5umph1ekS_tAJ_QMA-31" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="04" vertex="1">
+          <mxGeometry height="38" width="38" x="10" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-38" parent="i__5umph1ekS_tAJ_QMA-31" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 21px;&quot;&gt;&lt;b&gt;Payment&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="50" y="4" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-40" parent="i__5umph1ekS_tAJ_QMA-31" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;p style=&quot;text-align: left;&quot;&gt;&lt;b&gt;&lt;font style=&quot;font-size: 19px;&quot;&gt;Enter card details and select Pay EGP 250 .&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;If all 3 places are secured, the screen shows &quot;Processing payment...&quot;&lt;/span&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&lt;strong&gt;Approved Go to 05 / Unavailable Go to 07 / Declined Go to 08&lt;/strong&gt;&lt;/span&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="90" width="470" x="8" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-221" parent="i__5umph1ekS_tAJ_QMA-31" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;span style=&quot;font-size: 23px;&quot;&gt;&lt;b&gt;Payment&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="10" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-248" parent="i__5umph1ekS_tAJ_QMA-31" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="3 tickets / 20 December 2026 / 10:00 AM" vertex="1">
+          <mxGeometry height="30" width="220" x="35" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-249" parent="i__5umph1ekS_tAJ_QMA-31" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1;fontSize=17;" value="Total&amp;nbsp; EGP 250" vertex="1">
+          <mxGeometry height="38" width="120" x="510" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-251" edge="1" parent="i__5umph1ekS_tAJ_QMA-31" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=light-dark(#000000,#818181);exitX=0.992;exitY=0.457;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="646.65" y="180" as="sourcePoint" />
+            <mxPoint x="17.350000000000023" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-252" parent="i__5umph1ekS_tAJ_QMA-31" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="Payment method" vertex="1">
+          <mxGeometry height="30" width="110" x="30" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-253" parent="i__5umph1ekS_tAJ_QMA-31" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#000000,#FFFFFF);strokeWidth=2;strokeColor=light-dark(#000000,#000000);perimeterSpacing=0;fontColor=light-dark(#000000,#000000);" value="&amp;nbsp;Card Payment&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;nbsp;&lt;strong&gt;▼&lt;/strong&gt;&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="175" x="35" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-254" parent="i__5umph1ekS_tAJ_QMA-31" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#000000,#FFFFFF);strokeWidth=2;strokeColor=light-dark(#000000,#000000);perimeterSpacing=0;fontColor=light-dark(#000000,#000000);" value="&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;● &lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;● &lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;● &lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;4242                          &lt;/span&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="355" x="255" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-256" parent="i__5umph1ekS_tAJ_QMA-31" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Card number&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="110" x="242" y="192" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-255" parent="i__5umph1ekS_tAJ_QMA-31" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#000000,#FFFFFF);strokeWidth=2;strokeColor=light-dark(#000000,#000000);perimeterSpacing=0;fontColor=light-dark(#000000,#000000);" value="&lt;span style=&quot;white-space: pre-wrap; font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;white-space: pre-wrap; font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left;&quot;&gt;● / &lt;/span&gt;&lt;span style=&quot;white-space: pre-wrap; font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;white-space: pre-wrap; font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left;&quot;&gt;●       &lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="130" x="35" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-257" parent="i__5umph1ekS_tAJ_QMA-31" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;Expiry date&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="110" x="17" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-258" parent="i__5umph1ekS_tAJ_QMA-31" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#000000,#FFFFFF);strokeWidth=2;strokeColor=light-dark(#000000,#000000);perimeterSpacing=0;fontColor=light-dark(#000000,#000000);" value="&lt;span style=&quot;white-space: pre-wrap; font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;white-space: pre-wrap; font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left;&quot;&gt;● / &lt;/span&gt;&lt;span style=&quot;white-space: pre-wrap; font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;white-space: pre-wrap; font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left;&quot;&gt;●       &lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="130" x="255" y="289" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-259" parent="i__5umph1ekS_tAJ_QMA-31" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;Security code&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="95" x="254" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-260" parent="i__5umph1ekS_tAJ_QMA-31" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Pay EGP 250&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="200" x="416" y="351" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-261" edge="1" parent="i__5umph1ekS_tAJ_QMA-31" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=light-dark(#000000,#000000);entryX=0.788;entryY=0.778;entryDx=0;entryDy=0;entryPerimeter=0;startSize=14;endSize=9;sourcePerimeterSpacing=0;fixedPointSpacing=1;strokeWidth=3;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="660" y="399.98" as="sourcePoint" />
+            <mxPoint x="616.02" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-41" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="510" width="670" x="1800" y="194" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-42" parent="i__5umph1ekS_tAJ_QMA-41" style="whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="350" width="650" x="10" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-43" parent="i__5umph1ekS_tAJ_QMA-41" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#647687;fontColor=#ffffff;strokeColor=light-dark(#000000,#000000);strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="45" width="650" x="10" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-44" parent="i__5umph1ekS_tAJ_QMA-41" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;h3&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Giza Museum&amp;nbsp;&lt;/font&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="30" width="130" x="20" y="57.5" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-45" parent="i__5umph1ekS_tAJ_QMA-41" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Home&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="430" y="57.5" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-46" parent="i__5umph1ekS_tAJ_QMA-41" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Tickets ▼&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="90" x="520" y="57.5" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-47" parent="i__5umph1ekS_tAJ_QMA-41" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="05" vertex="1">
+          <mxGeometry height="38" width="38" x="10" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-48" parent="i__5umph1ekS_tAJ_QMA-41" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 21px;&quot;&gt;&lt;b&gt;Tickets issued&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="160" x="50" y="4" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-49" parent="i__5umph1ekS_tAJ_QMA-41" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;From 04 / UI-UC02-04&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="160" x="500" y="8" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-50" parent="i__5umph1ekS_tAJ_QMA-41" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;p&gt;&lt;b&gt;&lt;font style=&quot;font-size: 19px;&quot;&gt;Payment is approved. The visitor receives three QR tickets&lt;/font&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Return to Home opens the main menu.&lt;/span&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&lt;strong&gt;Home Go to 01&lt;/strong&gt;&lt;/span&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="98" width="547" x="3" y="412" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-264" parent="i__5umph1ekS_tAJ_QMA-41" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;span style=&quot;font-size: 23px;&quot;&gt;&lt;b&gt;Payment successful&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="230" x="15" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-265" parent="i__5umph1ekS_tAJ_QMA-41" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="3 tickets issued / 20 December 2026 / 10:00 AM" vertex="1">
+          <mxGeometry height="30" width="261.5" x="15" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-266" parent="i__5umph1ekS_tAJ_QMA-41" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);strokeWidth=2;perimeterSpacing=0;rounded=0;glass=0;shadow=0;multiple=0;" value="" vertex="1">
+          <mxGeometry height="108" width="108" x="42" y="201" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-269" parent="i__5umph1ekS_tAJ_QMA-41" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);strokeWidth=2;perimeterSpacing=0;rounded=0;glass=0;shadow=0;multiple=0;fontColor=light-dark(#000000,#000000);" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;QR&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="60" x="66" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-285" parent="i__5umph1ekS_tAJ_QMA-41" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);strokeWidth=2;perimeterSpacing=0;rounded=0;glass=0;shadow=0;multiple=0;" value="" vertex="1">
+          <mxGeometry height="108" width="108" x="270" y="201" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-286" parent="i__5umph1ekS_tAJ_QMA-41" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);strokeWidth=2;perimeterSpacing=0;rounded=0;glass=0;shadow=0;multiple=0;" value="" vertex="1">
+          <mxGeometry height="108" width="108" x="522" y="201" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-287" parent="i__5umph1ekS_tAJ_QMA-41" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);strokeWidth=2;perimeterSpacing=0;rounded=0;glass=0;shadow=0;multiple=0;fontColor=light-dark(#000000,#000000);" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;QR&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="60" x="294" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-288" parent="i__5umph1ekS_tAJ_QMA-41" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);strokeWidth=2;perimeterSpacing=0;rounded=0;glass=0;shadow=0;multiple=0;fontColor=light-dark(#000000,#000000);" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;QR&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="60" x="546" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-289" parent="i__5umph1ekS_tAJ_QMA-41" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="Adult" vertex="1">
+          <mxGeometry height="9" width="30" x="81" y="209" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-290" parent="i__5umph1ekS_tAJ_QMA-41" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="T-101" vertex="1">
+          <mxGeometry height="9" width="39" x="78" y="288" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-291" parent="i__5umph1ekS_tAJ_QMA-41" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="Adult" vertex="1">
+          <mxGeometry height="9" width="30" x="309" y="209" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-292" parent="i__5umph1ekS_tAJ_QMA-41" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="T-102" vertex="1">
+          <mxGeometry height="9" width="39" x="304.5" y="288" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-297" parent="i__5umph1ekS_tAJ_QMA-41" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;b style=&quot;font-size: 15px;&quot;&gt;Paid EGP 250&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="108" x="31" y="347" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-298" parent="i__5umph1ekS_tAJ_QMA-41" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Return to Home&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="45" width="170" x="443" y="334.5" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-299" edge="1" parent="i__5umph1ekS_tAJ_QMA-41" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=light-dark(#000000,#000000);entryX=0.788;entryY=0.778;entryDx=0;entryDy=0;entryPerimeter=0;startSize=14;endSize=9;sourcePerimeterSpacing=0;fixedPointSpacing=1;strokeWidth=3;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="656.98" y="395.98" as="sourcePoint" />
+            <mxPoint x="613" y="366" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-51" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="500" width="660" x="1803" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-57" parent="i__5umph1ekS_tAJ_QMA-51" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="07" vertex="1">
+          <mxGeometry height="38" width="38" x="10" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-58" parent="i__5umph1ekS_tAJ_QMA-51" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 21px;&quot;&gt;&lt;b&gt;Places no longer available&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="280" x="50" y="4" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-59" parent="i__5umph1ekS_tAJ_QMA-51" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;From 04 / AS-02&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="510" y="8" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-60" parent="i__5umph1ekS_tAJ_QMA-51" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;p&gt;&lt;b&gt;&lt;font style=&quot;font-size: 19px;&quot;&gt;Only 1 place remains when the system checks again&lt;/font&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;.&lt;br&gt;&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;strong style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-size: 12px;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;span style=&quot;font-weight: normal; font-size: 14px;&quot;&gt;The payment request is never sent.&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&lt;strong&gt;No payment taken&lt;/strong&gt;&lt;/span&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="88" width="480" x="9" y="412" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-327" parent="i__5umph1ekS_tAJ_QMA-51" style="whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="350" width="650" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-328" parent="i__5umph1ekS_tAJ_QMA-51" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#647687;fontColor=#ffffff;strokeColor=light-dark(#000000,#000000);strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="45" width="650" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-329" parent="i__5umph1ekS_tAJ_QMA-51" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;h3&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Giza Museum&amp;nbsp;&lt;/font&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="30" width="130" x="10" y="52.5" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-330" parent="i__5umph1ekS_tAJ_QMA-51" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Home&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="420" y="52.5" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-331" parent="i__5umph1ekS_tAJ_QMA-51" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Tickets ▼&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="90" x="510" y="52.5" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-332" parent="i__5umph1ekS_tAJ_QMA-51" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;span style=&quot;font-size: 23px;&quot;&gt;&lt;b&gt;Payment&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-333" parent="i__5umph1ekS_tAJ_QMA-51" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="3 tickets / 20 December 2026 / 10:00 AM" vertex="1">
+          <mxGeometry height="30" width="220" x="25" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-334" parent="i__5umph1ekS_tAJ_QMA-51" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1;fontSize=17;" value="Total&amp;nbsp; EGP 250" vertex="1">
+          <mxGeometry height="38" width="120" x="500" y="101" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-335" edge="1" parent="i__5umph1ekS_tAJ_QMA-51" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=light-dark(#000000,#818181);exitX=0.992;exitY=0.457;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="636.6500000000001" y="175" as="sourcePoint" />
+            <mxPoint x="7.349999999999909" y="175" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-336" parent="i__5umph1ekS_tAJ_QMA-51" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="Payment method" vertex="1">
+          <mxGeometry height="30" width="110" x="20" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-337" parent="i__5umph1ekS_tAJ_QMA-51" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#000000,#FFFFFF);strokeWidth=2;strokeColor=light-dark(#000000,#000000);perimeterSpacing=0;fontColor=light-dark(#000000,#000000);" value="&amp;nbsp;Card Payment&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;nbsp;&lt;strong&gt;▼&lt;/strong&gt;&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="175" x="25" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-338" parent="i__5umph1ekS_tAJ_QMA-51" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#000000,#FFFFFF);strokeWidth=2;strokeColor=light-dark(#000000,#000000);perimeterSpacing=0;fontColor=light-dark(#000000,#000000);" value="&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;● &lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;● &lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;● &lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;4242                          &lt;/span&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="355" x="245" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-339" parent="i__5umph1ekS_tAJ_QMA-51" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Card number&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="110" x="232" y="187" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-342" parent="i__5umph1ekS_tAJ_QMA-51" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#000000,#FFFFFF);strokeWidth=2;strokeColor=light-dark(#000000,#000000);perimeterSpacing=0;fontColor=light-dark(#000000,#000000);align=left;" value="" vertex="1">
+          <mxGeometry height="120" width="630" x="10" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-346" parent="i__5umph1ekS_tAJ_QMA-51" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Only 1 place is left for this time slot.&lt;/h1&gt;&lt;p&gt;&lt;b&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;You requested 3 tickets. No payment was taken.&lt;br&gt;Choose another time or reduce the ticket quantity.&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="98" width="469" x="16" y="278" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-61" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="520" width="660" x="2570" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-67" parent="i__5umph1ekS_tAJ_QMA-61" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="06" vertex="1">
+          <mxGeometry height="38" width="38" x="10" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-68" parent="i__5umph1ekS_tAJ_QMA-61" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 21px;&quot;&gt;&lt;b&gt;Selection rejected&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="210" x="50" y="4" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-69" parent="i__5umph1ekS_tAJ_QMA-61" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;From 02 / AS-01&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="510" y="8" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-70" parent="i__5umph1ekS_tAJ_QMA-61" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;p&gt;&lt;b&gt;&lt;font style=&quot;font-size: 19px;&quot;&gt;The visitor requests 5 tickets when only 3 places are free.&lt;/font&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;strong style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-size: 12px;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;span style=&quot;font-weight: normal; font-size: 14px;&quot;&gt;The selection fails before payment.&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;strong&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;font style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;No tickets issued&lt;/font&gt;&lt;/font&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="98" width="539" x="6" y="411" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-300" parent="i__5umph1ekS_tAJ_QMA-61" style="whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);strokeWidth=2;" value="&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="350" width="650" x="5" y="61" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-301" parent="i__5umph1ekS_tAJ_QMA-61" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#647687;fontColor=#ffffff;strokeColor=light-dark(#000000,#000000);strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="45" width="650" x="5" y="51" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-302" parent="i__5umph1ekS_tAJ_QMA-61" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;h3&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Giza Museum&amp;nbsp;&lt;/font&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="30" width="130" x="15" y="58.5" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-303" parent="i__5umph1ekS_tAJ_QMA-61" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Home&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="425" y="58.5" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-304" parent="i__5umph1ekS_tAJ_QMA-61" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Tickets ▼&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="90" x="515" y="58.5" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-305" parent="i__5umph1ekS_tAJ_QMA-61" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Select tickets&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="121" x="18" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-306" parent="i__5umph1ekS_tAJ_QMA-61" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="Visit date" vertex="1">
+          <mxGeometry height="30" width="60" x="20" y="141" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-307" parent="i__5umph1ekS_tAJ_QMA-61" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#000000,#FFFFFF);strokeWidth=2;strokeColor=light-dark(#000000,#000000);perimeterSpacing=0;fontColor=light-dark(#000000,#000000);" value="20 December 2026&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;strong&gt;▼&lt;/strong&gt;&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="210" x="24" y="171" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-308" parent="i__5umph1ekS_tAJ_QMA-61" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#000000,#FFFFFF);strokeWidth=2;strokeColor=light-dark(#000000,#000000);perimeterSpacing=0;fontColor=light-dark(#000000,#000000);" value="10:00 AM&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;nbsp;&lt;strong&gt;▼&lt;/strong&gt;&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="130" x="265" y="171" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-309" parent="i__5umph1ekS_tAJ_QMA-61" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="Entry time" vertex="1">
+          <mxGeometry height="30" width="70" x="259" y="141" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-310" edge="1" parent="i__5umph1ekS_tAJ_QMA-61" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=light-dark(#000000,#818181);exitX=0.962;exitY=0.674;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="607" y="252.25" as="sourcePoint" />
+            <mxPoint x="20" y="251.75" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-311" parent="i__5umph1ekS_tAJ_QMA-61" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="Ticket type" vertex="1">
+          <mxGeometry height="30" width="70" x="19" y="221" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-312" parent="i__5umph1ekS_tAJ_QMA-61" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="Price per ticket" vertex="1">
+          <mxGeometry height="30" width="90" x="285" y="221" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-313" parent="i__5umph1ekS_tAJ_QMA-61" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="Adult" vertex="1">
+          <mxGeometry height="30" width="60" x="12" y="261" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-314" parent="i__5umph1ekS_tAJ_QMA-61" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="Student" vertex="1">
+          <mxGeometry height="30" width="60" x="16" y="311" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-315" parent="i__5umph1ekS_tAJ_QMA-61" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="EGP 100" vertex="1">
+          <mxGeometry height="30" width="60" x="285" y="261" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-316" parent="i__5umph1ekS_tAJ_QMA-61" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="EGP50" vertex="1">
+          <mxGeometry height="30" width="60" x="280" y="311" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-317" parent="i__5umph1ekS_tAJ_QMA-61" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="Quantity" vertex="1">
+          <mxGeometry height="30" width="60" x="495" y="221" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-318" parent="i__5umph1ekS_tAJ_QMA-61" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#000000,#FFFFFF);strokeWidth=2;strokeColor=light-dark(#000000,#000000);perimeterSpacing=0;fontColor=light-dark(#000000,#000000);" value="&amp;nbsp;&lt;b&gt;−&lt;/b&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &lt;b&gt;4&lt;/b&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;b&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;+&lt;/font&gt;&lt;/b&gt;&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="130" x="460" y="261" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-319" parent="i__5umph1ekS_tAJ_QMA-61" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#000000,#FFFFFF);strokeWidth=2;strokeColor=light-dark(#000000,#000000);perimeterSpacing=0;fontColor=light-dark(#000000,#000000);" value="&amp;nbsp;&lt;b&gt;−&lt;/b&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &lt;b&gt;1&lt;/b&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;b&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;+&lt;/font&gt;&lt;/b&gt;&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="130" x="460" y="301" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-325" parent="i__5umph1ekS_tAJ_QMA-61" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;3 places left !&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="95" x="510" y="171" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-326" parent="i__5umph1ekS_tAJ_QMA-61" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#000000,#FFFFFF);strokeWidth=2;strokeColor=light-dark(#000000,#000000);perimeterSpacing=0;fontColor=light-dark(#000000,#000000);" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b style=&quot;background-color: transparent;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;You selected 5 tickets . Only 3 places are left&amp;nbsp;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;b&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b style=&quot;background-color: transparent;&quot;&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;Reduce the quantity or choose another entry time.&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="38" width="600" x="20" y="353" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-71" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="510" width="660" x="2550" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-77" parent="i__5umph1ekS_tAJ_QMA-71" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="08" vertex="1">
+          <mxGeometry height="38" width="38" x="10" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-78" parent="i__5umph1ekS_tAJ_QMA-71" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 21px;&quot;&gt;&lt;b&gt;Payment declined&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="210" x="50" y="4" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-79" parent="i__5umph1ekS_tAJ_QMA-71" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;From 04 / AS-03&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="510" y="8" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-80" parent="i__5umph1ekS_tAJ_QMA-71" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;p&gt;&lt;b&gt;&lt;font style=&quot;font-size: 19px;&quot;&gt;The provider declines the card after 3 places are held&amp;nbsp;&lt;/font&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;.&lt;br&gt;&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;strong style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); font-size: 12px;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;span style=&quot;font-weight: normal; font-size: 14px;&quot;&gt;The system releases all 3 places.&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;&lt;strong&gt;No tickets issued&lt;/strong&gt;&lt;/span&gt;&lt;/div&gt;&lt;p&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="95" width="510" y="409" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-347" parent="i__5umph1ekS_tAJ_QMA-71" style="whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#FFFFFF);strokeColor=light-dark(#000000,#000000);strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="350" width="650" x="5" y="59" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-348" parent="i__5umph1ekS_tAJ_QMA-71" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#647687;fontColor=#ffffff;strokeColor=light-dark(#000000,#000000);strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="45" width="650" x="5" y="49" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-349" parent="i__5umph1ekS_tAJ_QMA-71" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;h3&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Giza Museum&amp;nbsp;&lt;/font&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="30" width="130" x="15" y="56.5" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-350" parent="i__5umph1ekS_tAJ_QMA-71" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Home&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="425" y="56.5" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-351" parent="i__5umph1ekS_tAJ_QMA-71" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Tickets ▼&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="90" x="515" y="56.5" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-352" parent="i__5umph1ekS_tAJ_QMA-71" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;span style=&quot;font-size: 23px;&quot;&gt;&lt;b&gt;Payment&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="5" y="109" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-353" parent="i__5umph1ekS_tAJ_QMA-71" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="3 tickets / 20 December 2026 / 10:00 AM" vertex="1">
+          <mxGeometry height="30" width="220" x="30" y="149" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-354" parent="i__5umph1ekS_tAJ_QMA-71" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1;fontSize=17;" value="Total&amp;nbsp; EGP 250" vertex="1">
+          <mxGeometry height="38" width="120" x="505" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-355" edge="1" parent="i__5umph1ekS_tAJ_QMA-71" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=light-dark(#000000,#818181);exitX=0.992;exitY=0.457;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="641.6500000000001" y="179" as="sourcePoint" />
+            <mxPoint x="12.349999999999909" y="179" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-356" parent="i__5umph1ekS_tAJ_QMA-71" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="Payment method" vertex="1">
+          <mxGeometry height="30" width="110" x="25" y="189" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-357" parent="i__5umph1ekS_tAJ_QMA-71" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#000000,#FFFFFF);strokeWidth=2;strokeColor=light-dark(#000000,#000000);perimeterSpacing=0;fontColor=light-dark(#000000,#000000);" value="&amp;nbsp;Card Payment&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;nbsp;&lt;strong&gt;▼&lt;/strong&gt;&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="175" x="30" y="219" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-358" parent="i__5umph1ekS_tAJ_QMA-71" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#000000,#FFFFFF);strokeWidth=2;strokeColor=light-dark(#000000,#000000);perimeterSpacing=0;fontColor=light-dark(#000000,#000000);" value="&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;● &lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;● &lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;●&lt;/span&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;● &lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(0, 0, 0));&quot;&gt;&lt;span style=&quot;font-family: ui-monospace, &amp;quot;Cascadia Mono&amp;quot;, &amp;quot;Segoe UI Mono&amp;quot;, &amp;quot;Liberation Mono&amp;quot;, Menlo, Monaco, Consolas, monospace; font-size: 13px; text-align: left; white-space: pre-wrap;&quot;&gt;4242                          &lt;/span&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="355" x="250" y="219" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-359" parent="i__5umph1ekS_tAJ_QMA-71" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);fontStyle=1" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Card number&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="110" x="237" y="191" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-360" parent="i__5umph1ekS_tAJ_QMA-71" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#000000,#FFFFFF);strokeWidth=2;strokeColor=light-dark(#000000,#000000);perimeterSpacing=0;fontColor=light-dark(#000000,#000000);align=left;" value="" vertex="1">
+          <mxGeometry height="120" width="630" x="15" y="274" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-361" parent="i__5umph1ekS_tAJ_QMA-71" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fontColor=light-dark(#000000,#000000);" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Payment declined&lt;/h1&gt;&lt;p&gt;&lt;b&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;Insufficient funds. No tickets were issued.&lt;br&gt;Your 3 places are available to other visitors again.&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="98" width="469" x="21" y="282" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-263" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 18px;&quot;&gt;UI-UC02-03&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="1430" y="754" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-293" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="T-103" vertex="1">
+          <mxGeometry height="9" width="39" x="2359" y="482" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-294" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#000000);" value="Student" vertex="1">
+          <mxGeometry height="9" width="30" x="2362" y="403" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-295" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Text" vertex="1">
+          <mxGeometry height="30" width="60" x="2080" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-323" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Text" vertex="1">
+          <mxGeometry height="30" width="60" x="2910" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="i__5umph1ekS_tAJ_QMA-324" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Text" vertex="1">
+          <mxGeometry height="30" width="60" x="2910" y="440" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

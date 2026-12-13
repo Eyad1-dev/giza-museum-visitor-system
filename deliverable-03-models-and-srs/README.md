@@ -22,4 +22,4 @@ The two reports describe the same museum system from different perspectives. The
 - [Diagram previews](diagrams/exports/) include the [domain class model](diagrams/exports/Kareem%27sDomainModelDiagram.drawio.png) and the [group reservation lifecycle](diagrams/exports/mostafa-state%20machine%20diagram%20group%20reservation.drawio.png). Report 1 contains the full set of figures.
 - [Analysis and requirements sources](sources/) include the [noun analysis](sources/Noun%20Technique%20Analysis.docx), [CRUD matrix](sources/Ali-CRUD-Analysis.xlsx) and team requirements documents.
 
-[Previous — User stories and use cases](../deliverable-02-use-cases/) · [Project overview](../)
+[Previous — User stories and use cases](../deliverable-02-use-cases/) · [Project overview](../) · [Next — UI design](../deliverable-04-ui-design/)
